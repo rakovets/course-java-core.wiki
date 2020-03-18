@@ -4,16 +4,6 @@
 - [Git](https://git-scm.com/)
 
 
-## Useful links
-- [RegEx](https://javarush.ru/groups/posts/regulyarnye-vyrazheniya-v-java)
-- [Стек и куча в Java](https://topjava.ru/blog/stack-and-heap-in-java)
-
-
-## Common
-1. [IntelliJ IDEA](intellij-idea)
-1. [Code Convention](code-convention)
-1. [Checkstyle IDEA plugin](сheckstyle-idea-plugin)
-
 
 ## Java
 1. [Введение](intro-to-java)
